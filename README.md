@@ -23,3 +23,10 @@ Form Sections:
 - Add a form with fields for Name, Email, and Password.
 
 - Include buttons to reset the form and submit the data.
+Footer Section:
+
+- Add a footer with:
+
+- logo and social media links (Facebook, Instagram, YouTube).
+
+- Copyright text: 'All Rights Reserved ©2025.'
